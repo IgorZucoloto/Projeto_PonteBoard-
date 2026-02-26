@@ -42,7 +42,7 @@ Este projeto aborda os seguintes conceitos de eletrônica analógica:
 
 ## 🖼️ Render 3D da PCB
 
-![Render da PCB](render.png)
+![Render da PCB](p3d.png)
 
 ---
 
